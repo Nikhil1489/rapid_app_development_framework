@@ -1,0 +1,25 @@
+{
+    "public": ".",
+    "rewrites": [
+        {
+            "source": "/docs",
+            "destination": "/docs/index.html"
+        },
+        {
+            "source": "/docs/**",
+            "destination": "/docs/index.html"
+        },
+        {
+            "source": "/examples",
+            "destination": "/examples/index.html"
+        },
+        {
+            "source": "/voice_ai",
+            "destination": "/examples/voice_ai.html"
+        },
+        {
+            "source": "/examples/**",
+            "destination": "/examples/index.html"
+        }
+    ]
+}

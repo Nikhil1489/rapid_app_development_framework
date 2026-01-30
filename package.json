@@ -1,0 +1,45 @@
+{
+    "name": "silver-bullet",
+    "version": "0.1.0",
+    "description": "Silver Bullet - Ultra-fast reactive framework for modern applications",
+    "type": "module",
+    "main": "dist/silver-bullet.cjs.js",
+    "module": "dist/silver-bullet.esm.js",
+    "exports": {
+        ".": {
+            "import": "./dist/silver-bullet.esm.js",
+            "require": "./dist/silver-bullet.cjs.js"
+        }
+    },
+    "scripts": {
+        "test": "node tests/test_core.js",
+        "build": "rollup -c",
+        "dev": "rollup -c -w",
+        "serve": "npx serve .",
+        "example:hello": "node examples/hello_world.js",
+        "example:freq": "node examples/frequency_form.js"
+    },
+    "keywords": [
+        "framework",
+        "reactive",
+        "frequency-aware"
+    ],
+    "author": "Antigravity",
+    "license": "ISC",
+    "devDependencies": {
+        "@rollup/plugin-commonjs": "^29.0.0",
+        "@rollup/plugin-html": "^2.0.0",
+        "@rollup/plugin-node-resolve": "^16.0.3",
+        "@rollup/plugin-typescript": "^12.3.0",
+        "postcss": "^8.5.6",
+        "rollup": "^4.54.0",
+        "rollup-plugin-livereload": "^2.0.5",
+        "rollup-plugin-postcss": "^4.0.2",
+        "rollup-plugin-serve": "^3.0.0",
+        "tslib": "^2.8.1",
+        "typescript": "^5.9.3"
+    },
+    "dependencies": {
+        "morphdom": "^2.7.7"
+    }
+}
